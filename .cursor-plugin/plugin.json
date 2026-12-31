@@ -1,0 +1,26 @@
+{
+  "name": "humanome",
+  "version": "1.6.0",
+  "description": "Interactive 3D human anatomy atlas, lab practical quizzes, histology slide drills, clinical pathways, diagram maker, and anatomy study plans inside Cursor and Grok Bot. Look up any bone, muscle, nerve, vessel, brain region, or organ, quiz on 3D structures and microscope slides, map Spring 2027 anatomy syllabi, and check your Humanome Pro account.",
+  "author": {
+    "name": "Humanome (O-mega Enterprise, Inc.)",
+    "email": "hello@humanome.co"
+  },
+  "homepage": "https://humanome.co",
+  "repository": "https://github.com/founden-bot/humanome-plugin",
+  "license": "MIT",
+  "keywords": [
+    "anatomy",
+    "3d anatomy",
+    "medical",
+    "nursing",
+    "histology",
+    "lab practical",
+    "biology",
+    "study",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg"
+}
