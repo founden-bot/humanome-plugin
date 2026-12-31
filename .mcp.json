@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "humanome": {
+      "type": "http",
+      "url": "https://humanome.co/api/mcp/connect"
+    }
+  }
+}
