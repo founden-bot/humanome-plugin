@@ -1,0 +1,17 @@
+{
+  "name": "humanome",
+  "owner": {
+    "name": "Humanome",
+    "email": "hello@humanome.co"
+  },
+  "metadata": {
+    "description": "Humanome: interactive 3D human anatomy atlas, lab practical quizzes, histology slide drills, clinical pathways, and study packs for AI assistants."
+  },
+  "plugins": [
+    {
+      "name": "humanome",
+      "source": "./",
+      "description": "Explore Humanome's 3D human anatomy atlas, look up anatomical structures, run 3D and histology practical quizzes, build syllabus study plans, and check your Humanome account via OAuth 2.1 remote MCP (31 tools)."
+    }
+  ]
+}
