@@ -61,3 +61,10 @@ When you add this plugin in Cursor or Grok Bot, click **Connect** to sign in or 
 - Privacy Policy: https://humanome.co/legal/privacy
 - Terms of Service: https://humanome.co/legal/terms
 - Support: https://humanome.co/contact (`hello@humanome.co`)
+
+## Discovery Manifests & 2027 3D Anatomy Resources
+
+- **AI Catalog & MCP Server Card:** `https://humanome.co/.well-known/ai-catalog.json` | `https://humanome.co/.well-known/mcp/server-card.json`
+- **npm stdio bridge (`humanome-mcp@1.0.5`):** `npx -y humanome-mcp`
+- **Spring 2027 Student Buyer Guide & Open Feeds (CC BY-SA 4.0):** https://humanome.co/spring-2027-anatomy-guide | https://humanome.co/feeds/3d-anatomy-buyer-guide.json
+- **3D Clinical Organs & Joints Pack ($29) & Complete 5-Pack 3D Bundle ($59, save $68):** https://humanome.co/anatomy-models/3d-pack | [Gumroad](https://humanome.gumroad.com/l/complete-3d-anatomy-bundle) | [itch.io Bundle](https://itch.io/s/255698/complete-3d-anatomy-creator-educator-bundle-5-packs)
